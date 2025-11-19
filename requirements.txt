@@ -1,0 +1,8 @@
+Flask
+flask-cors
+Werkzeug
+numpy
+scipy
+scikit-learn
+joblib
+threadpoolctl
