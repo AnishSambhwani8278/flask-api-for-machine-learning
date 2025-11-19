@@ -32,11 +32,6 @@ Everything runs using **Flask**, **SQLite**, and **Scikit-Learn**.
 
 ### 1. Clone the repo
 
-```bash
-git clone <your-repo-url>
-cd <your-project-folder>
-```
-
 ### 2. Install dependencies
 
 ```bash
@@ -59,7 +54,7 @@ http://127.0.0.1:5000
 
 ## 📂 **API Endpoints**
 
-### ### **POST /api/register**
+### **POST /api/register**
 
 Create a new user.
 
@@ -116,5 +111,3 @@ Train an ML model and return metrics.
 * Models are trained in real-time per request — heavy computations may be slow on free hosting.
 * California Housing and 20 Newsgroups datasets are large and may not work on low-resource servers.
 * SQLite is local only; use PostgreSQL/MySQL if deploying at scale.
-* Dockerfile + deployment guide
-  Just tell me.
